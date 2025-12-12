@@ -1,0 +1,14 @@
+D:\src\contests\Kood\Kood\Kood9\bin\Debug\net10.0\Kood9.exe
+D:\src\contests\Kood\Kood\Kood9\bin\Debug\net10.0\Kood9.deps.json
+D:\src\contests\Kood\Kood\Kood9\bin\Debug\net10.0\Kood9.runtimeconfig.json
+D:\src\contests\Kood\Kood\Kood9\bin\Debug\net10.0\Kood9.dll
+D:\src\contests\Kood\Kood\Kood9\bin\Debug\net10.0\Kood9.pdb
+D:\src\contests\Kood\Kood\Kood9\obj\Debug\net10.0\Kood9.GeneratedMSBuildEditorConfig.editorconfig
+D:\src\contests\Kood\Kood\Kood9\obj\Debug\net10.0\Kood9.AssemblyInfoInputs.cache
+D:\src\contests\Kood\Kood\Kood9\obj\Debug\net10.0\Kood9.AssemblyInfo.cs
+D:\src\contests\Kood\Kood\Kood9\obj\Debug\net10.0\Kood9.csproj.CoreCompileInputs.cache
+D:\src\contests\Kood\Kood\Kood9\obj\Debug\net10.0\Kood9.dll
+D:\src\contests\Kood\Kood\Kood9\obj\Debug\net10.0\refint\Kood9.dll
+D:\src\contests\Kood\Kood\Kood9\obj\Debug\net10.0\Kood9.pdb
+D:\src\contests\Kood\Kood\Kood9\obj\Debug\net10.0\Kood9.genruntimeconfig.cache
+D:\src\contests\Kood\Kood\Kood9\obj\Debug\net10.0\ref\Kood9.dll
