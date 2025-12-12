@@ -1,7 +1,7 @@
 ﻿using System;
 using System.Linq;
 
-namespace Kood10;
+namespace Day10;
 
 public static class Program
 {

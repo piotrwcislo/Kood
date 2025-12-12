@@ -1,9 +1,9 @@
 <Solution>
   <Folder Name="/Kood2025/">
-    <File Path="Kood2025/Day01/input-1.txt" />
     <Project Path="Kood2025/Day07/Day07.csproj" />
     <Project Path="Kood2025/Day08/Day08.csproj" />
-    <Project Path="Kood2025/Day09/Kood9.csproj" />
-    <Project Path="Kood2025/Day10/Kood10.csproj" />
+    <Project Path="Kood2025/Day09/Day09.csproj" />
+    <Project Path="Kood2025/Day10/Day10.csproj" />
+    <Project Path="Kood2025/Day11/Day11.csproj" />
   </Folder>
 </Solution>
